@@ -11,7 +11,7 @@ Thank you for your interest in contributing to NizViewer! We welcome pull reques
 5. **Make Changes:** Write your code. Make sure your code adheres to the existing architectural styles and DOM parsing strategies.
 6. **Test:** Load the unpacked extension into Chrome/Firefox and verify that it works properly on Indeed.
 7. **Commit & Push:** Commit your changes with a descriptive message and push to your fork.
-8. **Submit a Pull Request:** Open a PR against the `master` branch of the main repository.
+8. **Submit a Pull Request:** Open a PR against the `main` branch of the main repository.
 
 ## Development Guidelines
 
