@@ -4,7 +4,7 @@ Thank you for your interest in contributing to NizViewer! We welcome pull reques
 
 ## How to Contribute
 
-1. **Fork the Repository:** Fork [https://github.com/umairhex/nizviewer](https://github.com/umairhex/nizviewer) to your own GitHub account.
+1. **Fork the Repository:** Fork [https://github.com/umairhex/nizviewer](https://github.com/umairhex/nizviewer) to your own GitHub account, unless the repository owner has given you write access.
 2. **Clone the Repo:** Clone it to your local machine.
 3. **Install Dependencies:** Run `pnpm install` (or `npm install`) to grab the necessary dev dependencies (like Web-Ext, ESLint, Prettier, and Sharp).
 4. **Create a Branch:** Create a feature branch for your work: `git checkout -b feature/my-awesome-feature`.
